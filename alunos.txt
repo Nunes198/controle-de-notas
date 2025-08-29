@@ -1,0 +1,2 @@
+João Silva;Matemática:8.5,7.0,9.0;media_final:8.166666666666666
+Maria Santos;Português:9.0,8.5;media_final:8.75

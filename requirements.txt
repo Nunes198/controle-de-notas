@@ -1,0 +1,28 @@
+# Sistema de Controle de Notas - Requirements
+# Este programa utiliza apenas bibliotecas padrão do Python
+
+# ===== DEPENDÊNCIAS =====
+# Este programa NÃO requer instalação de pacotes externos
+# Usa apenas a biblioteca 'os' que é parte da biblioteca padrão do Python
+
+# ===== REQUISITOS DO SISTEMA =====
+# Python 3.6 ou superior
+# Sistema operacional: Windows, macOS ou Linux
+
+# ===== INSTRUÇÕES DE INSTALAÇÃO =====
+# 1. Certifique-se de ter Python 3.6+ instalado:
+#    python3 --version
+#
+# 2. Clone ou baixe os arquivos do projeto
+#
+# 3. Execute o programa diretamente:
+#    python3 programa_notas.py
+#
+# 4. (Opcional) Para verificar o código com linting:
+#    pip install flake8
+#    flake8 --max-line-length=79 programa_notas.py
+
+# ===== DEPENDÊNCIAS OPCIONAIS PARA DESENVOLVIMENTO =====
+# flake8>=6.0.0          # Para verificação de estilo PEP 8
+# black>=23.0.0          # Para formatação automática de código
+# pytest>=7.0.0          # Para testes unitários (se adicionados no futuro)
